@@ -1,0 +1,28 @@
+:root { --bg: #080a0b; --surface: #121517; --line: rgba(245,245,245,.08); --text: #f5f5f5; --text2: #9ca3af; --accent: #22c35e; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 400 17px/1.65 "IBM Plex Sans Arabic", "IBM Plex Sans", system-ui, sans-serif; }
+a { color: var(--accent); }
+.wrap { max-width: 760px; margin: 0 auto; padding: 32px 24px 64px; }
+header { display: flex; align-items: center; gap: 12px; padding-bottom: 24px; border-bottom: 1px solid var(--line); }
+header img { width: 32px; height: auto; }
+header b { font-size: 20px; font-weight: 600; }
+header .bar { width: 2px; height: 20px; background: var(--accent); border-radius: 1px; }
+header nav { margin-inline-start: auto; display: flex; gap: 16px; font-size: 15px; }
+header nav a { color: var(--text2); text-decoration: none; }
+header nav a:hover, header nav a:focus { color: var(--text); }
+h1 { margin: 40px 0 8px; font-size: 32px; line-height: 1.25; font-weight: 600; }
+h2 { margin: 32px 0 8px; font-size: 20px; font-weight: 500; }
+p, li { color: #d6d9dc; }
+.muted { color: var(--text2); font-size: 15px; }
+ul { padding-inline-start: 20px; }
+li { margin: 4px 0; }
+section[lang="ar"] { margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--line); }
+section[lang="ar"] h1, section[lang="ar"] h2 { line-height: 1.4; }
+/* Latin words and codes inside Arabic keep their own direction, so punctuation stays on the right side */
+section[lang="ar"] code, section[lang="ar"] bdi { unicode-bidi: isolate; direction: ltr; }
+/* the product itself, framed like the TV it runs on */
+.shot { margin: 32px 0 8px; }
+.shot img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); box-shadow: 0 16px 40px rgba(0,0,0,.45); }
+.shot figcaption { margin-top: 12px; color: var(--text2); font-size: 14px; }
+footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--text2); font-size: 14px; }
